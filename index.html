@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Form</title>
+</head>
+<body>
+    <form id="myForm" action="#">
+        <fieldset>
+        <legend>Ro'yxatdan o'tish</legend>
+        <label for="ism">Ism kiriting</label>
+        <input  id="ism" type="text" name="ism" required placeholder="Ism">
+        <label for="emil">Email kiriting</label>
+        <input type="email" name="email" id="email" required placeholder="Email kiriting">
+        <label for="possword">Porolni kiriting</label>
+        <input type="password" name="possword" id="possword"required placeholder="Porolni kiriting">
+        <label for="coment">Izoh</label>
+        <textarea name="text" id="coment" placeholder="yozing..."></textarea>
+        <label for="jins">Jinsingizni tanlang</label>
+        <select name="jins" id="jins" required>
+            <option value="">Tanlang</option>
+            <option value="Erkak">Erkak</option>
+            <option value="Ayol">Ayol</option>
+        </select>
+        <label for="chek">
+            <input type="checkbox" id="chek" required>
+            Roziman
+        </label>
+        <button class="btn" type="reset">Tozalash</button>
+        <button class="btn" type="submit">Yuborish</button>
+        </fieldset>
+    </form>
+    <script src="./app.js"></script>
+</body>
+</html>
